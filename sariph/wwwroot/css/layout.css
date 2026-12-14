@@ -5,6 +5,7 @@
     padding: 0px;
     margin: 0px;
     border-width: 0px;
+    box-sizing: border-box;
 }
 
 html
@@ -109,12 +110,55 @@ header hgroup
 
 #content-frame
 {
-    overflow: hidden;
-    height: 80%;
-    width: 100%;
-    padding: 1rem;
-    
-    vertical-align: top;
+    max-width: 44rem;
+    margin-left: 1.5rem;
+    padding: 1.5rem 1.5rem 1rem 0;
+}
+
+.intro p
+{
+    line-height: 1.65;
+    font-size: 1.05rem;
+}
+
+.identity-links
+{
+    margin-top: 2rem;
+}
+
+.link-group
+{
+    margin-top: 1.5rem;
+}
+
+.link-group h2
+{
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+}
+
+.link-group ul
+{
+    list-style-type: none;
+}
+
+.link-group li
+{
+    margin-bottom: 0.85rem;
+    line-height: 1.5;
+}
+
+.link-desc
+{
+    margin-top: 0.2rem;
+    font-size: 0.95rem;
+}
+
+footer
+{
+    max-width: 44rem;
+    margin-left: 1.5rem;
+    padding: 0 1.5rem 2rem 0;
 }
 
 .tile-group h1
@@ -135,7 +179,8 @@ header hgroup
 
 .disclaimer
 {
-    margin-top: 3rem;
+    margin-top: 2.5rem;
+    line-height: 1.4;
 }
 
 /* -BEGIN resume styles */
