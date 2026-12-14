@@ -92,12 +92,12 @@ header hgroup
 
 #name
 {
-    font-size: 250%;
+    font-size: clamp(1.85rem, 6vw, 2.5rem);
 }
 
 #occupation
 {
-    font-size: 125%;
+    font-size: clamp(0.95rem, 3vw, 1.25rem);
     text-align: right;
     margin-top: 0.15rem;
 }
@@ -187,6 +187,55 @@ footer
 .disclaimer
 {
     line-height: 1.4;
+}
+
+@media (max-width: 36rem)
+{
+    header hgroup
+    {
+        display: block;
+    }
+
+    #occupation
+    {
+        text-align: left;
+        margin-top: 0.25rem;
+    }
+
+    #content-frame
+    {
+        padding: 1.25rem 0 0.75rem 0;
+    }
+
+    .intro p
+    {
+        font-size: 1rem;
+    }
+
+    .identity-links
+    {
+        margin-top: 1.75rem;
+    }
+
+    footer
+    {
+        margin-top: 2rem;
+        padding: 1rem 0 2rem 0;
+    }
+}
+
+@media (pointer: coarse)
+{
+    .link-group a
+    {
+        display: inline-block;
+        padding-block: 0.25rem;
+    }
+
+    .link-group li
+    {
+        margin-bottom: 1.1rem;
+    }
 }
 
 /* -BEGIN resume styles */
