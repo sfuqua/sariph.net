@@ -16,9 +16,11 @@ html
 {
     background-color: var(--background);
     overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
     
     color: var(--foreground);
-    font-family: "Segoe UI", Tahoma, Geneva, sans-serif;
+    font-family: "Segoe UI", system-ui, -apple-system, Tahoma, Geneva, sans-serif;
 }
 
 h1, h2, h3, h4, h5
