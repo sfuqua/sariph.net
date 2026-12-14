@@ -15,21 +15,23 @@
     <link rel="stylesheet" href="~/css/animation.css" />
 </head>
 <body>
-    <header>
-        <hgroup>
-            <h1 id="name">Steven Fuqua</h1>
-            <h2 id="occupation">Principal Software Engineer, Microsoft</h2>
-        </hgroup>
-    </header>
+    <div class="page-shell">
+        <header>
+            <hgroup>
+                <h1 id="name">Steven Fuqua</h1>
+                <h2 id="occupation">Principal Software Engineer, Microsoft</h2>
+            </hgroup>
+        </header>
 
-    <main id="content-frame">
-        @RenderBody()
-    </main>
+        <main id="content-frame">
+            @RenderBody()
+        </main>
 
-    <footer>
-        <p class="disclaimer">
-            This is a personal website &mdash; all opinions and projects here are my own and do not reflect any endorsement by Microsoft.
-        </p>
-    </footer>
+        <footer>
+            <p class="disclaimer">
+                This is a personal website &mdash; all opinions and projects here are my own and do not reflect any endorsement by Microsoft.
+            </p>
+        </footer>
+    </div>
 </body>
 </html>
