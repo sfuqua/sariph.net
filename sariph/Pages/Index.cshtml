@@ -3,97 +3,69 @@
 @{
     Layout = "SiteLayout";
     ViewData["Title"] = "Steven Fuqua";
-    /*if (!Context.Request.Headers["X-Requested-With"].Any(s => s == "XMLHttpRequest"))
-    {
-        Layout = "~/Views/Shared/SiteLayout.cshtml";
-    }*/
 }
-<h1>Under (re)Construction :)</h1>
-@{ /*
-          <ul class="flex">
-              <li>
-                  <nav class="tile-group">
-                      <h1>Personal</h1>
-                      <ul class="flex">
-                          <li>
-                              <a class="tile" href="~/Home/Resume">
-                                  <div class="label">Resume</div>
-                              </a>
-                          </li>
-                          <li>
-                              <a class="tile" href="~/Home/About">
-                                  <div class="label">About Me</div>
-                              </a>
-                          </li>
-                      </ul>
-                  </nav>
-              </li>
 
-              <li>
-                  <nav class="tile-group">
-                      <h1>Projects</h1>
-                      <ul class="flex">
-                      @foreach (var tile in Model.Projects)
-                      {
-                          <li>
-                              <a class="@Model.GetTileClass(tile)" style="@Model.GetTileStyle(tile)" href="@Href($"~/Projects/{tile.ProjectId}")">
-                                  <div class="label">@tile.Label</div>
-                              </a>
-                          </li>
-                      }
-                      </ul>
-                  </nav>
-              </li>
+<section class="intro" aria-label="Introduction">
+    <p>
+        I enjoy building and musing about sustainable software systems. My career has ranged across the modern web
+        platform (IE and Edge) to mobile applications, push notification architecture, AB testing and experimentation,
+        social features, growth (XBOX). Lately I've spent a lot of time thinking about what it means to work with
+        agentic AI, while holding firm against sacrificing discernment, maintainability, or human accountability. Most
+        of what I write is grounded in a systems lens with a running theme: &ldquo;quality&rdquo; is a product of what
+        we intentionally design into a system and its balancing loops, and also in what we choose to deliberately leave
+        out.
+    </p>
+</section>
 
-              <li>
-                  <nav class="tile-group">
-                      <h1>Contact</h1>
-                      <ul class="flex">
-                          <li>
-                              <a class="tile email" href="mailto:steven@sariph.net">
-                                  <div class="label">
-                                      <p>Email</p>
-                                      <p>steven@sariph.net</p>
-                                  </div>
-                              </a>
-                          </li>
-                          <li>
-                              <a class="tile email" href="mailto:sfuqua@microsoft.com">
-                                  <div class="label">
-                                      <p>Email</p>
-                                      <p>sfuqua@microsoft.com</p>
-                                  </div>
-                              </a>
-                          </li>
-                          <li>
-                              <a class="tile facebook hide-name" href="http://www.facebook.com/sjfuquajr">
-                                  <div class="label">
-                                      Facebook
-                                  </div>
-                              </a>
-                          </li>
-                          <li>
-                              <a class="tile twitter hide-name" href="http://www.twitter.com/SansSariph">
-                                  <div class="label">
-                                      <p>Twitter</p>
-                                      <p>@@SansSariph</p>
-                                  </div>
-                              </a>
-                          </li>
-                          <li>
-                              <a class="tile linkedin hide-name" href="http://www.linkedin.com/in/sjfuquajr">
-                                  <div class="label">
-                                      LinkedIn
-                                  </div>
-                              </a>
-                          </li>
-                      </ul>
-                  </nav>
-              </li>
-          </ul>
+<nav class="identity-links" aria-label="Work, writing, and profiles">
+    <section class="link-group">
+        <h2>What I'm working on</h2>
+        <ul>
+            <li>
+                <a href="https://github.com/sfuqua/agentic-praxis">Agentic Praxis</a>
+                <p class="link-desc">
+                    Cross-project engineering doctrine and portable practice plugins focused on human intent,
+                    operational safety, and systemic trust.
+                </p>
+            </li>
+            <li>
+                <span class="item-title">Techn&#275;</span>
+                <p class="link-desc">
+                    My personal software factory and governance harness on top of the Copilot CLI and Claude Code
+                    (screenshots and shareable architecture docs under construction).
+                </p>
+            </li>
+            <li>
+                <a href="https://github.com/sfuqua">GitHub (@@sfuqua)</a>
+                <p class="link-desc">Projects, experiments, OSS contributions.</p>
+            </li>
+        </ul>
+    </section>
 
-          <p class="disclaimer">
-              This is a personal website - all opinions and projects on this website are my own and do not reflect any endorsement by Microsoft.
-          </p>
-          */
-}
+    <section class="link-group">
+        <h2>Writing</h2>
+        <ul>
+            <li>
+                <a href="https://medium.com/@@sanssariph/the-negative-space-of-good-code-20371b97f28e">
+                    The negative space of &ldquo;good code&rdquo;
+                </a>
+                <p class="link-desc">
+                    On craft, holding uncertainty, and what I still find fascinating about frontier models.
+                </p>
+            </li>
+            <li>
+                <a href="https://medium.com/@@sanssariph">Medium (@@sanssariph)</a>
+                <p class="link-desc">Essays and occasional deep-dives.</p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="link-group">
+        <h2>Elsewhere</h2>
+        <ul>
+            <li>
+                <a href="https://www.linkedin.com/in/sjfuquajr">LinkedIn</a>
+            </li>
+        </ul>
+    </section>
+</nav>
