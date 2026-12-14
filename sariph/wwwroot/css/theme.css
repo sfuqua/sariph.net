@@ -1,11 +1,23 @@
 /* BEGIN general styles */
 
+:root
+{
+    --background: #0a0c13;
+    --foreground: #ece8de;
+    --muted-foreground: #a3a9bb;
+    --border: #2a3248;
+    --deemphasized-foreground: #737a8f;
+    --charter: #cfdcf0;
+    --reaction: #4f9bff;
+    --free-magic: #b48cff;
+}
+
 html
 {
-    background-color: #080808;
+    background-color: var(--background);
     overflow-x: hidden;
     
-    color: white;
+    color: var(--foreground);
     font-family: "Segoe UI", Tahoma, Geneva, sans-serif;
 }
 
@@ -14,23 +26,43 @@ h1, h2, h3, h4, h5
     font-weight: normal;
 }
 
+#name
+{
+    color: var(--foreground);
+}
+
+#occupation
+{
+    color: var(--muted-foreground);
+}
+
+.link-group h2
+{
+    color: var(--charter);
+}
+
+/* When finalizing the palette I realized this looks like an inversion of the
+   historical unstyled blue links that turn purple. I decided to keep it anyway.
+   I like purple. */
 a
 {
-    color: inherit;
+    color: var(--free-magic);
     text-decoration: underline;
     text-underline-offset: 0.2em;
-    text-decoration-color: rgba(255, 255, 255, 0.45);
+    text-decoration-color: rgba(180, 140, 255, 0.42);
+    transition: color 0.15s, text-decoration-color 0.15s;
 }
 
 a:hover,
 a:focus-visible
 {
-    text-decoration-color: white;
+    color: var(--reaction);
+    text-decoration-color: var(--reaction);
 }
 
 a:focus-visible
 {
-    outline: 2px solid white;
+    outline: 2px solid var(--reaction);
     outline-offset: 3px;
 }
 
@@ -99,18 +131,18 @@ a:focus-visible
 
 .item-title
 {
-    color: white;
+    color: var(--charter);
 }
 
 .link-desc
 {
-    color: #a0a0a0;
+    color: var(--muted-foreground);
 }
 
 .disclaimer
 {
     font-size: 0.875rem;
-    color: #a0a0a0;
+    color: var(--deemphasized-foreground);
 }
 
 .project-list h3

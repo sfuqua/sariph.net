@@ -71,15 +71,23 @@ ul.flex
 /* END general styles */
 /* BEGIN header styles */
 
+.page-shell
+{
+    width: 100%;
+    max-width: clamp(44rem, 72vw, 76rem);
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
 header
 {
-    height: 10%;
+    padding-top: clamp(1.75rem, 4vw, 3rem);
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid var(--border);
 }
 header hgroup
 {
     display: inline-block;
-    margin-top: 1.5rem;
-    margin-left: 1.5rem;
 }
 
 #name
@@ -91,6 +99,7 @@ header hgroup
 {
     font-size: 125%;
     text-align: right;
+    margin-top: 0.15rem;
 }
 
 .back-button
@@ -110,9 +119,7 @@ header hgroup
 
 #content-frame
 {
-    max-width: 44rem;
-    margin-left: 1.5rem;
-    padding: 1.5rem 1.5rem 1rem 0;
+    padding: 1.75rem 0 1rem 0;
 }
 
 .intro p
@@ -123,18 +130,18 @@ header hgroup
 
 .identity-links
 {
-    margin-top: 2rem;
+    margin-top: 2.25rem;
 }
 
 .link-group
 {
-    margin-top: 1.5rem;
+    margin-top: 1.65rem;
 }
 
 .link-group h2
 {
     font-size: 1.35rem;
-    margin-bottom: 0.6rem;
+    margin-bottom: 0.65rem;
 }
 
 .link-group ul
@@ -144,7 +151,7 @@ header hgroup
 
 .link-group li
 {
-    margin-bottom: 0.85rem;
+    margin-bottom: 0.95rem;
     line-height: 1.5;
 }
 
@@ -156,9 +163,9 @@ header hgroup
 
 footer
 {
-    max-width: 44rem;
-    margin-left: 1.5rem;
-    padding: 0 1.5rem 2rem 0;
+    margin-top: 2.5rem;
+    padding: 1.25rem 0 2.5rem 0;
+    border-top: 1px solid var(--border);
 }
 
 .tile-group h1
@@ -179,7 +186,6 @@ footer
 
 .disclaimer
 {
-    margin-top: 2.5rem;
     line-height: 1.4;
 }
 
